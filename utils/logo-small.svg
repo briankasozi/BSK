@@ -1,0 +1,13 @@
+<svg width="150" height="45" viewBox="0 0 150 45" xmlns="http://www.w3.org/2000/svg">
+  
+  <circle cx="22.5" cy="22.5" r="18" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+  
+  
+  <text x="22.5" y="28" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="11">BSK</text>
+  
+  
+  <text x="50" y="18" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">BSK School</text>
+  
+  
+  <text x="50" y="31" fill="#d1d5db" font-family="Arial, sans-serif" font-size="10">Excellence in Education</text>
+</svg>

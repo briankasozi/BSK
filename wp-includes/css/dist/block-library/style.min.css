@@ -1,0 +1,19 @@
+/* WordPress Core Block Library Styles */
+/* This is a decoy file to simulate WordPress installation */
+
+.wp-block {
+    max-width: 100%;
+}
+
+.wp-block-group {
+    box-sizing: border-box;
+}
+
+.wp-block-heading {
+    margin: 0.67em 0;
+}
+
+/* Simulate WordPress CSS classes */
+.site-header, .site-footer, .site-main {
+    display: block;
+}
